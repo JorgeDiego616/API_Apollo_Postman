@@ -7,6 +7,10 @@ const resolvers = {
         poemas: async () => await db.select().table('Poema'),
         clientes: async () => await db.select().table('Cliente'),
 
+        poeta: async (_, { poet_code }) => {
+        return await db('Poeta').where({ poet_code }).first();
+        },
+
         // Procedimientos almacenados
         getPoetaPoema: async () => {
             const result = await db.raw('CALL getPoeta_poema_14446()');

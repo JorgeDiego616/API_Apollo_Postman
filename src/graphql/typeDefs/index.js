@@ -69,6 +69,7 @@ const typeDefs = gql`
 
     type Query {
         poetas: [Poeta_14446]
+        poeta(poet_code: Int!): Poeta_14446
         poemas: [Poema_14446]
         clientes: [Cliente_14446]
         getPoetaPoema: [PoetaPoema_14446]
